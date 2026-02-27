@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Sora:wght@100..800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <img src="img/Vector.svg" alt="">
+            <h3>NUMBERS</h3>
+    </header>
+        <main>
+            <p class="online">ONLINE - GRATUITO</p>
+            <h1>SORTEADOR DE NÚMEROS</h1>
+            <div>
+                <img src="img/Frame (1).svg" alt="">
+                <span>Como funciona o sorteador de números?</span>
+            <p>O sorteador utiliza um algoritmo de geração aleatória para criar números dentro do intervalo especificado pelo usuário.</p>
+        </div>
+        <div>
+            <img src="img/Frame (1).svg" alt="">
+            <span>Posso escolher o intervalo dos números?</span>
+            <p>Sim, você pode definir os valores mínimo e máximo para o intervalo dos números sorteados.</p>
+        </div>
+    </main>
+    <aside>
+        <div id="telaInicial">
+            <h2>QUERO SORTEAR:</h2>
+            <p class="description">defina o intervalo e a quantidade de números, clique em "Sortear" e veja os resultados na tela. É rápido e fácil!</p>
+        <div class="containerAside">
+            <div class="div1">
+                <p class="numbers">NÚMEROS</p>
+                <input type="number" id="number">
+            </div>
+            <div class="div2">
+                <p>DE</p>
+                <input type="number" id="of">
+            </div>
+            <div class="div3">
+                <p>ATÉ</p>
+                <input type="number" id="until">
+            </div>
+        </div>
+        <div class="repeat">
+            <label for="" class="switch">
+                <input type="checkbox" name="repeat" id="repeat">
+                <span class="slider"></span>
+            </label>
+            <span>Não repetir número</span>
+        </div>
+        <button id="sortear">SORTEAR -></button>
+    </div>
+
+            <div id="telaResultado" class="hidden">
+                <p id="voltar">voltar</p>
+                <h2>RESULTADO DO SORTEIO</h2>
+                <p class="result"></p>
+                <button id="sortearNovamente">SORTEAR NOVAMENTE</button>
+            </div>
+        
+    </aside>
+</div>
+    <script src="script.js"></script>
+</body>
+
+</html>
